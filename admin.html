@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClearEase Admin</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#2b1b4d">
+<style>
+:root{--ink:#10231c;--g:#0b6b43;--r:#b3261e;--a:#9a6700;--bg:#f1f5f2;--line:#cfd9d3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Trebuchet MS",system-ui,sans-serif}
+header{background:var(--ink);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
+header b{font-size:18px;letter-spacing:.3px}main{max-width:760px;margin:0 auto;padding:16px}
+h2{margin:.2em 0}.m{color:#4a5d54;margin:0 0 8px}
+.card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--line);border-radius:6px;padding:12px;margin:10px 0}
+.card.ok{border-left-color:var(--g)}.card.no{border-left-color:var(--r)}
+.stamp{display:inline-block;border:2px solid;border-radius:4px;padding:0 8px;font-weight:700;transform:rotate(-3deg);float:right;font-size:14px}
+.g{color:var(--g)}.r{color:var(--r)}.a{color:var(--a)}
+.bar{height:12px;background:#dbe5df;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g);transition:width .5s}
+.it{border-top:1px dashed var(--line);margin-top:8px;padding-top:8px;font-size:15px}
+button{font:inherit;border:0;border-radius:5px;padding:7px 12px;margin:4px 6px 0 0;background:var(--g);color:#fff;cursor:pointer}
+button.w{background:#fff;color:var(--ink);border:1px solid var(--ink)}button.d{background:var(--r)}
+input,select{font:inherit;padding:8px;border:1px solid var(--ink);border-radius:5px;width:100%;margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+.sheet{background:#fff;border:2px solid var(--ink);padding:16px;margin-top:14px}
+:focus-visible{outline:3px solid #f5b700;outline-offset:2px}small{color:#4a5d54}
+@media print{header,.card,button,.bar,h2,.m,p.np{display:none}.sheet{border:0;margin:0}body{background:#fff}}
+</style></head><body><div id="app"></div>
+<script src="firebase-config.js"></script>
+<script>window.PAGE='admin'</script>
+<script src="app.js"></script></body></html>
